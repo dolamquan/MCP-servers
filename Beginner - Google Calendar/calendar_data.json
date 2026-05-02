@@ -1,0 +1,38 @@
+[
+    {
+        "title": "CS lecture",
+        "date": "2026-05-03",
+        "start": "10:00",
+        "end": "11:30"
+    },
+    {
+        "title": "Group meeting",
+        "date": "2026-05-03",
+        "start": "14:00",
+        "end": "15:00"
+    },
+    {
+        "title": "Study session",
+        "date": "2026-05-03",
+        "start": "16:00",
+        "end": "17:00"
+    },
+    {
+        "title": "Study session",
+        "date": "2026-05-03",
+        "start": "16:00",
+        "end": "17:00"
+    },
+    {
+        "title": "Study session",
+        "date": "2026-05-03",
+        "start": "16:00",
+        "end": "17:00"
+    },
+    {
+        "title": "hello world",
+        "date": "2026-06-02",
+        "start": "14:30",
+        "end": "15:30"
+    }
+]

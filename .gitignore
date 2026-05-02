@@ -1,0 +1,26 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+
+# Environment and local editor state
+.env
+.env.*
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Google Calendar secrets and local auth tokens
+**/credentials.json
+**/token.json
+**/client_secret_*.json
+
+# Optional local data files
+*.log
